@@ -1,4 +1,4 @@
-<img width="2000" height="2000" alt="ABMLOGO" src="https://github.com/user-attachments/assets/c08f2ff4-8fd0-4e81-8d35-03a79a1f9ab9" />
+<img width="2000" height="2000" alt="ABMLOGO" src="https://github.com/user-attachments/assets/fa316694-aba4-43ee-8be9-e6e4edbc9c2f" />
 
 # ABM-Azerilla-s-BodyTracking-Mod-
 This is a GTAG Mod for Body Tracking without Trackers for Content Creators and other people. It works on any headsets, any apps such as SteamLink or ALVR, and its ModSided and ServerSided. People that using the same mod sees Elbow tracking too. ServerSided see only head and body movement (almost like body tracking.)
