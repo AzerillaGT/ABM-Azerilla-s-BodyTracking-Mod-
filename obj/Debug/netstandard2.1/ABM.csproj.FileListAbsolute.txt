@@ -1,8 +1,0 @@
-C:\Users\EXCALIBUR\Downloads\ABM-project\bin\Debug\netstandard2.1\ABM.deps.json
-C:\Users\EXCALIBUR\Downloads\ABM-project\bin\Debug\netstandard2.1\ABM.dll
-C:\Users\EXCALIBUR\Downloads\ABM-project\obj\Debug\netstandard2.1\ABM.csproj.AssemblyReference.cache
-C:\Users\EXCALIBUR\Downloads\ABM-project\obj\Debug\netstandard2.1\ABM.GeneratedMSBuildEditorConfig.editorconfig
-C:\Users\EXCALIBUR\Downloads\ABM-project\obj\Debug\netstandard2.1\ABM.AssemblyInfoInputs.cache
-C:\Users\EXCALIBUR\Downloads\ABM-project\obj\Debug\netstandard2.1\ABM.AssemblyInfo.cs
-C:\Users\EXCALIBUR\Downloads\ABM-project\obj\Debug\netstandard2.1\ABM.csproj.CoreCompileInputs.cache
-C:\Users\EXCALIBUR\Downloads\ABM-project\obj\Debug\netstandard2.1\ABM.dll
