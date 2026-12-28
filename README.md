@@ -6,7 +6,7 @@ Fake body tracking for Gorilla Tag on PC VR. No extra trackers: the body and elb
 ## Install
 
 1. Install BepInEx 5.
-2. Download `ABM.dll` from **Releases** and unpack it into the Gorilla Tag folder.
+2. Download `ABM.Throw.the.folder.and.dll.file.in.plugins.zip` from **Releases** and unpack it into the Gorilla Tag folder.
 
 ## Controls
 
@@ -43,7 +43,7 @@ You need the .NET SDK and Gorilla Tag with BepInEx installed.
 dotnet build -c Release
 ```
 
-The build copies the mod into the game and creates `release/ABM.dll`. If the game is not in the default Steam folder:
+The build copies the mod into the game and creates `release/ABM.Throw.the.folder.and.dll.file.in.plugins.zip`. If the game is not in the default Steam folder:
 
 ```
 dotnet build -c Release -p:GamePath="D:\Games\Gorilla Tag"
