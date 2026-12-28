@@ -1,4 +1,5 @@
 # Azerilla's BodyTracking Mod (ABM)
+<img width="2000" height="2000" alt="ABMLOGO" src="https://github.com/user-attachments/assets/4a874005-4c14-4a4d-a56a-be728407e35d" />
 
 Fake body tracking for Gorilla Tag on PC VR. No extra trackers: the body and elbows are estimated from the headset and controllers.
 
