@@ -1,0 +1,44 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <AssemblyName>ABM</AssemblyName>
+    <RootNamespace>ABM</RootNamespace>
+    <Version>1.3.0</Version>
+    <DebugType>none</DebugType>
+    <GamePath Condition="'$(GamePath)' == ''">C:\Program Files (x86)\Steam\steamapps\common\Gorilla Tag</GamePath>
+    <ManagedPath>$(GamePath)\Gorilla Tag_Data\Managed</ManagedPath>
+    <PluginsPath>$(GamePath)\BepInEx\plugins</PluginsPath>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="$(GamePath)\BepInEx\core\BepInEx.dll" Private="false" />
+    <Reference Include="$(GamePath)\BepInEx\core\0Harmony.dll" Private="false" />
+    <Reference Include="$(ManagedPath)\*.dll" Exclude="$(ManagedPath)\mscorlib.dll;$(ManagedPath)\netstandard.dll;$(ManagedPath)\System*.dll" Private="false" />
+    <Asset Include="assets\*" />
+  </ItemGroup>
+
+  <Target Name="CheckGamePath" BeforeTargets="ResolveAssemblyReferences">
+    <Error Condition="!Exists('$(ManagedPath)')" Text="Gorilla Tag not found. Use: dotnet build -c Release -p:GamePath=&quot;path to Gorilla Tag&quot;" />
+  </Target>
+
+  <Target Name="Install" AfterTargets="Build" Condition="Exists('$(PluginsPath)')">
+    <Delete Files="$(PluginsPath)\FakeBodyTracking.dll" />
+    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(PluginsPath)" />
+    <Copy SourceFiles="@(Asset)" DestinationFolder="$(PluginsPath)\ABM" />
+  </Target>
+
+  <Target Name="Package" AfterTargets="Build" Condition="'$(Configuration)' == 'Release'">
+    <PropertyGroup>
+      <Stage>$(MSBuildProjectDirectory)\obj\package</Stage>
+      <ReleaseDir>$(MSBuildProjectDirectory)\release</ReleaseDir>
+    </PropertyGroup>
+    <RemoveDir Directories="$(Stage)" />
+    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(Stage)\BepInEx\plugins" />
+    <Copy SourceFiles="@(Asset)" DestinationFolder="$(Stage)\BepInEx\plugins\ABM" />
+    <MakeDir Directories="$(ReleaseDir)" />
+    <ZipDirectory SourceDirectory="$(Stage)" DestinationFile="$(ReleaseDir)\ABM-$(Version).zip" Overwrite="true" />
+    <Message Importance="high" Text="Release package: release\ABM-$(Version).zip" />
+  </Target>
+
+</Project>
